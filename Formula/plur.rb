@@ -5,13 +5,13 @@
 class Plur < Formula
   desc "Fast parallel test runner for Ruby/RSpec"
   homepage "https://github.com/rsanheim/plur"
-  version "0.83.0"
+  version "0.84.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/rsanheim/plur/releases/download/v0.83.0/plur_0.83.0_darwin_arm64.tar.gz"
-      sha256 "b17d2768c8a7cf0f480634863116945a7114db541b60ecd19cf17d4d1b52714b"
+      url "https://github.com/rsanheim/plur/releases/download/v0.84.0/plur_0.84.0_darwin_arm64.tar.gz"
+      sha256 "792e9f7e243c45071ae2623de645329ad99bf0fa986b5a7ad22185ddd1b09416"
 
       define_method(:install) do
         bin.install "plur"
@@ -21,15 +21,15 @@ class Plur < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/rsanheim/plur/releases/download/v0.83.0/plur_0.83.0_linux_amd64.tar.gz"
-      sha256 "431a6ff380ea9a0b577630d5f2b5bcd7286e1accd3462700633451653a57ca2a"
+      url "https://github.com/rsanheim/plur/releases/download/v0.84.0/plur_0.84.0_linux_amd64.tar.gz"
+      sha256 "f907959f037c47391485d9756f6249e69a8d475070246ca462d1adbc8eaf691f"
       define_method(:install) do
         bin.install "plur"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/rsanheim/plur/releases/download/v0.83.0/plur_0.83.0_linux_arm64.tar.gz"
-      sha256 "e84c6404c9681729db2c95aeb4066a66b81b09444ffda3f2673bd3b4d3ea78b6"
+      url "https://github.com/rsanheim/plur/releases/download/v0.84.0/plur_0.84.0_linux_arm64.tar.gz"
+      sha256 "195efeeba43e89052d4318ddfa3869f25b098dba68551f0f66a567176036f118"
       define_method(:install) do
         bin.install "plur"
       end
