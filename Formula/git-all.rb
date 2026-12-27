@@ -5,23 +5,23 @@ class GitAll < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/rsanheim/git-all/releases/download/v0.7.7/git-all-0.7.7-darwin-arm64.tar.gz"
-      sha256 "2e2ef42897d70a9e3f2f120f83d7ed2fde9283af51108155d7774da1ee5cc816"
+      url "https://github.com/rsanheim/git-all/releases/download/v0.7.8/git-all-0.7.8-darwin-arm64.tar.gz"
+      sha256 "dcfd8d8a56947df4ac3cab3799eb0452fd854116e0c6cc1e6cccdeaf04e13578"
     end
     on_intel do
-      url "https://github.com/rsanheim/git-all/releases/download/v0.7.7/git-all-0.7.7-darwin-x86_64.tar.gz"
-      sha256 "31f293a63decab7830374fbb85d2dc1921b607374f2248b05fd8103fe3386b5b"
+      url "https://github.com/rsanheim/git-all/releases/download/v0.7.8/git-all-0.7.8-darwin-x86_64.tar.gz"
+      sha256 "e525154ea83e9af886252fbd4fb4406338b0b800a53f83eb05c9fabb780daacc"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/rsanheim/git-all/releases/download/v0.7.7/git-all-0.7.7-linux-arm64.tar.gz"
-      sha256 "688b36e90f112b3444518b1395aa11e0fe5234ec3f20afd0a1dbd37713fb8234"
+      url "https://github.com/rsanheim/git-all/releases/download/v0.7.8/git-all-0.7.8-linux-arm64.tar.gz"
+      sha256 "5952f1e802314e94ea3a541ecc522bdd0d0254b0fb5f16a447732f0e0f7f6318"
     end
     on_intel do
-      url "https://github.com/rsanheim/git-all/releases/download/v0.7.7/git-all-0.7.7-linux-x86_64.tar.gz"
-      sha256 "603efef50d0a18cad775a94183a7e51b07b129e86ad10bf2f765af18dcff5c09"
+      url "https://github.com/rsanheim/git-all/releases/download/v0.7.8/git-all-0.7.8-linux-x86_64.tar.gz"
+      sha256 "0fec9949a5503ebf787c2f443c81deacd2e232f13a916550272689795b250036"
     end
   end
 
